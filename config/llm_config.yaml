@@ -1,0 +1,4 @@
+llm_type: gemini # openai / azure / claude / local / gemini
+model_name: gemini-pro-1
+temperature: 0
+local_model_path: ./models/mpt-7b-chat

@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+langchain>=0.1.0
+openai
+pyyaml
+faiss-cpu
+chromadb
+asyncio
+google-api-python-client

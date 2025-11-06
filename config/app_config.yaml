@@ -1,0 +1,8 @@
+app_type: rag # rag / agent
+retriever_type: faiss # faiss / chroma / weaviate / pinecone
+vector_index_path: ./index/faiss.index
+tools:
+  - name: calculator
+    description: Can perform math calculations
+  - name: web_search
+    description: Can search web for current info
